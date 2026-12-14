@@ -44,6 +44,9 @@ ament_target_dependencies(gtg rclcpp geometry_msgs turtlesim)
 add_executable(ps4 src/ps4.cpp)
 ament_target_dependencies(ps4 rclcpp geometry_msgs sensor_msgs)
 
+add_executable(fibonacci src/fibonacci.cpp)
+ament_target_dependencies(fibonacci rclcpp geometry_msgs)
+
 
 # (Additional executables for service nodes, parameter demo nodes, timers, etc.)
 
@@ -60,6 +63,7 @@ install(TARGETS
   generic
   gtg
   ps4
+  fibonacci
   # ... other executables ...
   DESTINATION lib/${PROJECT_NAME}
 )

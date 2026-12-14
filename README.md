@@ -3,6 +3,7 @@
 My earlier ROS 2 practice code, from basic publishers and subscribers to turtlesim, joystick control and sensor callbacks.
 
 - [talker and listener](src) — basic topic communication.
+- [fibonacci.cpp](src/fibonacci.cpp) — square Fibonacci spiral in turtlesim.
 - [ps4.cpp](src/ps4.cpp) — joystick input to Twist.
 - [ps4_combined.cpp](src/ps4_combined.cpp) — separate drive and arm commands.
 - [gps_sub.cpp](src/gps_sub.cpp) and [lidar_min_dist.cpp](src/lidar_min_dist.cpp) — sensor experiments.
